@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "launcher": {
+    "versionCode": 118,
+    "versionName": "1.0.0",
+    "apkUrl": "https://your-server.com/launcher/my-rp-launcher.apk"
+  },
+  "data": {
+    "baseUrl": "https://your-server.com/launcher/files/",
+    "extractedSize": 950000000,
+    "files": [
+      {
+        "name": "modpack_v1.zip",
+        "size": 0,
+        "sha256": "REPLACE_WITH_REAL_SHA256_HASH"
+      }
+    ],
+    "requiredFiles": [
+      {
+        "path": "texdb/gta3.img",
+        "size": 0
+      },
+      {
+        "path": "SAMP/settings.ini",
+        "size": 0
+      }
+    ]
+  }
+}
