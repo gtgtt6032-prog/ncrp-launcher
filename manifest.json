@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "launcher": {
+    "versionCode": 2,
+    "versionName": "NCRP-1.0.1",
+    "apkUrl": "https://github.com/gtgtt6032-prog/ncrp-launcher/raw/main/NCRP-v1.0.1-arm32-arm64.apk"
+  },
+  "data": {
+    "baseUrl": "https://YOUR_MODPACK_URL_HERE/files/",
+    "extractedSize": 950000000,
+    "files": [
+      {
+        "name": "ncrp_data.zip",
+        "size": 0,
+        "sha256": ""
+      }
+    ],
+    "requiredFiles": [
+      {
+        "path": "texdb/gta3.img",
+        "size": 0
+      },
+      {
+        "path": "SAMP/settings.ini",
+        "size": 0
+      }
+    ]
+  }
+}
